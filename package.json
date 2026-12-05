@@ -1,0 +1,8 @@
+{
+  "name": "dependabot-demo",
+  "version": "1.0.0",
+  "description": "Test repository for Dependabot integration",
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}
